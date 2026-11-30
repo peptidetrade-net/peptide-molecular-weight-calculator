@@ -35,3 +35,9 @@ Run the test suite from this directory using Node.js.
 ```sh
 node --test index.test.mjs
 ```
+
+## Official PeptideTrade resources
+
+- [PeptideTrade official website](https://peptidetrade.net/)
+- [Use the peptide molecular weight calculator online](https://peptidetrade.net/tools/peptide-molecular-weight-calculator)
+- [PeptideTrade COA library](https://peptidetrade.net/coa)
