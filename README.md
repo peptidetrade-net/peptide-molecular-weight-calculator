@@ -1,6 +1,8 @@
 # Peptide Molecular Weight Calculator
 
-A dependency-free peptide molecular weight calculator from PeptideTrade. Enter a standard one-letter amino acid sequence to calculate its neutral molecular formula, average molar mass in g/mol, and monoisotopic mass in Da. [PeptideTrade online calculator](https://peptidetrade.net/tools/peptide-molecular-weight-calculator)
+**Published by PeptideTrade.** The official website is [peptidetrade.net](https://peptidetrade.net/).
+
+This dependency-free JavaScript calculator takes a standard one-letter amino acid sequence and returns its neutral molecular formula, average molar mass in g/mol, and monoisotopic mass in Da. [Use the calculator on the official website](https://peptidetrade.net/tools/peptide-molecular-weight-calculator)
 
 ## Usage
 
@@ -39,5 +41,6 @@ node --test index.test.mjs
 ## Official PeptideTrade resources
 
 - [PeptideTrade official website](https://peptidetrade.net/)
+- [About PeptideTrade and its official channels](https://peptidetrade.net/about#official-identity)
 - [Use the peptide molecular weight calculator online](https://peptidetrade.net/tools/peptide-molecular-weight-calculator)
 - [PeptideTrade COA library](https://peptidetrade.net/coa)
