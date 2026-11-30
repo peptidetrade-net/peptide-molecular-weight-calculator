@@ -4,25 +4,35 @@
 
 This dependency-free JavaScript calculator takes a standard one-letter amino acid sequence and returns its neutral molecular formula, average molar mass in g/mol, and monoisotopic mass in Da. [Use the calculator on the official website](https://peptidetrade.net/tools/peptide-molecular-weight-calculator)
 
-## Usage
+## How to use the calculator
+
+1. Paste a sequence using the 20 standard one-letter amino acid codes. Lowercase letters, spaces and line breaks are accepted. Use the checkboxes for supported terminal modifications and keep the sequence field free of numbers or modification notation.
+2. Leave both options clear for free termini. Select **N-terminal acetylation**, **C-terminal amidation**, or both to match the peptide you are assessing.
+3. Read the results as you type or change an option. The output shows residue count, neutral formula, average molar mass in g/mol and monoisotopic mass in Da.
+
+## Worked examples
+
+Enter `AG` (alanine–glycine). Both examples have two residues.
+
+| Terminal options | Neutral formula | Average molar mass (g/mol) | Monoisotopic mass (Da) |
+| --- | --- | ---: | ---: |
+| Free termini | `C5H10N2O3` | 146.14 | 146.0691 |
+| C-terminal amidation only | `C5H11N3O2` | 145.16 | 145.0851 |
+
+## Use the JavaScript module
 
 Import the module from Node.js or another JavaScript environment that supports ES modules.
 
 ```js
 import { calculatePeptideMass } from './index.mjs';
 
-const result = calculatePeptideMass('AG');
-console.log(result.formula);                      // C5H10N2O3
-console.log(result.residueCount);                 // 2
-console.log(result.averageMolarMass.toFixed(2));   // 146.14 g/mol
-console.log(result.monoisotopicMass.toFixed(4));    // 146.0691 Da
+const freeTermini = calculatePeptideMass('AG');
+const amidated = calculatePeptideMass('AG', { amidated: true });
+console.log(freeTermini.formula); // C5H10N2O3
+console.log(amidated.formula);    // C5H11N3O2
 ```
 
-Use the 20 standard one-letter amino acid codes. Lowercase letters and whitespace are accepted. Empty input and unsupported characters throw an error. Both termini are free by default. The optional `acetylated` and `amidated` flags enable N-terminal acetylation and C-terminal amidation, respectively.
-
-## Reference example
-
-For `AG` with free termini, the neutral formula is `C5H10N2O3`, the average molar mass is **146.14 g/mol**, and the monoisotopic mass is **146.0691 Da**.
+The module accepts an optional `acetylated` flag for N-terminal acetylation and an `amidated` flag for C-terminal amidation. Both default to `false`. Empty input and unsupported characters throw an error.
 
 ## Calculation method and scope
 
