@@ -25,6 +25,19 @@ const ELEMENTS = ['C', 'H', 'N', 'O', 'S'];
 const AVERAGE_WEIGHTS = [12.0107, 1.00794, 14.0067, 15.9994, 32.065];
 const MONOISOTOPIC_MASSES = [12, 1.0078250319, 14.0030740052, 15.9949146221, 31.97207069];
 
+export const CALCULATOR_VERSION = '1.0.0';
+export const CALCULATOR_REPOSITORY_URL = 'https://github.com/peptidetrade-net/peptide-molecular-weight-calculator';
+export const CALCULATOR_RELEASE_URL = `${CALCULATOR_REPOSITORY_URL}/releases/tag/v${CALCULATOR_VERSION}`;
+
+const PRINCIPAL_ISOTOPES = [12, 1, 14, 16, 32];
+
+export const ATOMIC_MASS_TABLE = Object.freeze(ELEMENTS.map((element, i) => Object.freeze({
+  element,
+  isotope: PRINCIPAL_ISOTOPES[i],
+  averageMolarMass: AVERAGE_WEIGHTS[i],
+  monoisotopicMass: MONOISOTOPIC_MASSES[i],
+})));
+
 /**
  * Calculate the neutral formula, average molar mass (g/mol) and monoisotopic mass (Da).
  * @param {string} sequence Standard one-letter residue codes.

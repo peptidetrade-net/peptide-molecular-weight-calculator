@@ -4,6 +4,8 @@
 
 This dependency-free JavaScript calculator takes a standard one-letter amino acid sequence and returns its neutral molecular formula, average molar mass in g/mol, and monoisotopic mass in Da. [Use the calculator on the official website](https://peptidetrade.net/tools/peptide-molecular-weight-calculator)
 
+The reference version is **1.0.0**. Cite that version when reporting a calculation so the reader can recover the implementation and its constants. [Version 1.0.0 release](https://github.com/peptidetrade-net/peptide-molecular-weight-calculator/releases/tag/v1.0.0) · [Citation metadata](CITATION.cff)
+
 ## How to use the calculator
 
 1. Paste a sequence using the 20 standard one-letter amino acid codes. Lowercase letters, spaces and line breaks are accepted. Use the checkboxes for supported terminal modifications and keep the sequence field free of numbers or modification notation.
@@ -12,12 +14,16 @@ This dependency-free JavaScript calculator takes a standard one-letter amino aci
 
 ## Worked examples
 
-Enter `AG` (alanine–glycine). Both examples have two residues.
+Enter `AG` (alanine–glycine) to compare the four terminal configurations for this two-residue sequence.
 
 | Terminal options | Neutral formula | Average molar mass (g/mol) | Monoisotopic mass (Da) |
 | --- | --- | ---: | ---: |
 | Free termini | `C5H10N2O3` | 146.14 | 146.0691 |
 | C-terminal amidation only | `C5H11N3O2` | 145.16 | 145.0851 |
+| N-terminal acetylation only | `C7H12N2O4` | 188.18 | 188.0797 |
+| N-terminal acetylation and C-terminal amidation | `C7H13N3O3` | 187.20 | 187.0957 |
+
+The calculator reports theoretical values for the neutral molecule. An MS peak is reported as an ion’s mass-to-charge ratio (`m/z`) and depends on the charge and adduct. Check the reported molecular form, ion assignment and acceptance criterion before comparing with a COA. Batch identity and release rely on the corresponding analytical record. [PeptideTrade COA interpretation guide](https://peptidetrade.net/resources/how-to-read-a-peptide-coa)
 
 ## Use the JavaScript module
 
@@ -36,9 +42,19 @@ The module accepts an optional `acetylated` flag for N-terminal acetylation and 
 
 ## Calculation method and scope
 
-The estimate uses fixed atomic weights for the average molar mass and the principal isotopes of carbon, hydrogen, nitrogen, oxygen, and sulfur for the monoisotopic mass. The supported forms are neutral linear peptides with free termini, N-terminal acetylation, or C-terminal amidation. [CIAAW atomic weights](https://ciaaw.org/atomic-weights.htm) · [NIST isotope masses](https://physics.nist.gov/PhysRefData/Compositions/index.html)
+The calculator sums the residue formulas and adds H₂O for free termini. N-terminal acetylation adds C₂H₂O. C-terminal amidation adds one N and one H and removes one O. Apply both adjustments when both options are selected. For each mass convention, sum each element’s atom count multiplied by the corresponding constant.
 
-When comparing a theoretical neutral mass with a reported mass spectrometry result, check the report's molecular form, ion assignment, and acceptance criteria. Batch identity and release rely on the corresponding analytical record. [PeptideTrade COA interpretation guide](https://peptidetrade.net/resources/how-to-read-a-peptide-coa)
+| Element | Average (g/mol) | Principal isotope | Monoisotopic (Da) |
+| --- | ---: | --- | ---: |
+| C | 12.0107 | ¹²C | 12 |
+| H | 1.00794 | ¹H | 1.0078250319 |
+| N | 14.0067 | ¹⁴N | 14.0030740052 |
+| O | 15.9994 | ¹⁶O | 15.9949146221 |
+| S | 32.065 | ³²S | 31.97207069 |
+
+The table gives the exact constants used by version 1.0.0. CIAAW and NIST provide current reference values and describe the mass conventions. Use the fixed values above to reproduce this version’s results at full precision. [CIAAW atomic weights](https://ciaaw.org/atomic-weights.htm) · [NIST isotope masses](https://www.nist.gov/pml/atomic-weights-and-isotopic-compositions-relative-atomic-masses)
+
+The calculation covers neutral linear peptides made from the 20 standard residues. Salt forms, adducts, charged ions, disulfide bonds, cyclization, conjugates and side-chain modifications fall outside its scope. Paste the sequence without the FASTA header.
 
 ## Tests
 
@@ -47,6 +63,10 @@ Run the test suite from this directory using Node.js.
 ```sh
 node --test index.test.mjs
 ```
+
+## Cite the calculator
+
+PeptideTrade. *Peptide Molecular Weight Calculator*, version 1.0.0. [GitHub release](https://github.com/peptidetrade-net/peptide-molecular-weight-calculator/releases/tag/v1.0.0)
 
 ## Official PeptideTrade resources
 

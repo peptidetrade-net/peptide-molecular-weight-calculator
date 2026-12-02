@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this software, cite this version of the PeptideTrade calculator."
+type: software
+title: "Peptide Molecular Weight Calculator"
+authors:
+  - name: "PeptideTrade"
+    website: "https://peptidetrade.net/"
+version: "1.0.0"
+url: "https://peptidetrade.net/tools/peptide-molecular-weight-calculator"
+repository-code: "https://github.com/peptidetrade-net/peptide-molecular-weight-calculator"
+repository-artifact: "https://github.com/peptidetrade-net/peptide-molecular-weight-calculator/releases/tag/v1.0.0"
+abstract: "A dependency-free JavaScript calculator for the neutral molecular formula, average molar mass and monoisotopic mass of linear peptides made from standard amino acids, with optional N-terminal acetylation and C-terminal amidation."
