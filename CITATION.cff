@@ -1,6 +1,7 @@
 cff-version: 1.2.0
-message: "If you use this software, cite this version of the PeptideTrade calculator."
+message: "To cite the PeptideTrade calculator, use the version information below."
 type: software
+license: MIT
 title: "Peptide Molecular Weight Calculator"
 authors:
   - name: "PeptideTrade"
