@@ -1,10 +1,10 @@
 # Peptide Molecular Weight Calculator
 
-**Published by PeptideTrade.** The official website is [peptidetrade.net](https://peptidetrade.net/).
+**Published by PeptideTrade.** The official website is [peptidetrade.net](https://peptidetrade.net/). [MIT License](LICENSE)
 
 This dependency-free JavaScript calculator takes a standard one-letter amino acid sequence and returns its neutral molecular formula, average molar mass in g/mol, and monoisotopic mass in Da. [Use the calculator on the official website](https://peptidetrade.net/tools/peptide-molecular-weight-calculator)
 
-The reference version is **1.0.0**. Cite that version when reporting a calculation so the reader can recover the implementation and its constants. [Version 1.0.0 release](https://github.com/peptidetrade-net/peptide-molecular-weight-calculator/releases/tag/v1.0.0) · [Citation metadata](CITATION.cff)
+The reference version is **1.0.0**. Citing the version helps readers reproduce your calculation with the same implementation and constants. [Version 1.0.0 release](https://github.com/peptidetrade-net/peptide-molecular-weight-calculator/releases/tag/v1.0.0) · [Citation metadata](CITATION.cff)
 
 ## How to use the calculator
 
@@ -67,6 +67,14 @@ node --test index.test.mjs
 ## Cite the calculator
 
 PeptideTrade. *Peptide Molecular Weight Calculator*, version 1.0.0. [GitHub release](https://github.com/peptidetrade-net/peptide-molecular-weight-calculator/releases/tag/v1.0.0)
+
+## License
+
+PeptideTrade licenses the software, tests and documentation in this repository under the [MIT License](LICENSE). This grant includes [v1.0.0](https://github.com/peptidetrade-net/peptide-molecular-weight-calculator/tree/v1.0.0), whose original archive predates the license file.
+
+You may use, modify and distribute the software commercially. Include the copyright and permission notices from [LICENSE](LICENSE) in all copies or substantial portions of the software. Academic citations and links to the project are welcome and optional.
+
+PeptideTrade reserves its trademark and logo rights. The license covers only the contents of this repository. Linked websites, COA records and other external materials retain their own terms.
 
 ## Official PeptideTrade resources
 
