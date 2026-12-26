@@ -1,12 +1,14 @@
 cff-version: 1.2.0
-message: "To cite the PeptideTrade calculator, use the version information below."
+message: "Cite the archived release of the PeptideTrade calculator using the version DOI below."
 type: software
 license: MIT
 title: "Peptide Molecular Weight Calculator"
 authors:
-  - name: "PeptideTrade"
+  - name: "peptidetrade.net"
     website: "https://peptidetrade.net/"
 version: "1.0.0"
+date-released: 2026-12-02
+doi: "10.5281/zenodo.25647526"
 url: "https://peptidetrade.net/tools/peptide-molecular-weight-calculator"
 repository-code: "https://github.com/peptidetrade-net/peptide-molecular-weight-calculator"
 repository-artifact: "https://github.com/peptidetrade-net/peptide-molecular-weight-calculator/releases/tag/v1.0.0"
