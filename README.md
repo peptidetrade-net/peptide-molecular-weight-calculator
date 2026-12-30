@@ -4,7 +4,7 @@
 
 This dependency-free JavaScript calculator takes a standard one-letter amino acid sequence and returns its neutral molecular formula, average molar mass in g/mol, and monoisotopic mass in Da. [Use the calculator on the official website](https://peptidetrade.net/tools/peptide-molecular-weight-calculator)
 
-The reference version is **1.0.0**. [Zenodo DOI 10.5281/zenodo.25647526](https://doi.org/10.5281/zenodo.25647526) · [GitHub release](https://github.com/peptidetrade-net/peptide-molecular-weight-calculator/releases/tag/v1.0.0) · [Citation metadata](CITATION.cff)
+The reference version is **1.0.0**. [Zenodo DOI 10.5281/zenodo.25647526](https://doi.org/10.5281/zenodo.25647526) · [GitHub release](https://github.com/PeptideTrade/peptide-molecular-weight-calculator/releases/tag/v1.0.0) · [Citation metadata](CITATION.cff)
 
 ## How to use the calculator
 
@@ -72,7 +72,7 @@ This DOI identifies version 1.0.0. The archive contains the original tagged file
 
 ## License
 
-PeptideTrade licenses the software, tests and documentation in this repository under the [MIT License](LICENSE). This grant includes [v1.0.0](https://github.com/peptidetrade-net/peptide-molecular-weight-calculator/tree/v1.0.0), whose original archive predates the license file.
+PeptideTrade licenses the software, tests and documentation in this repository under the [MIT License](LICENSE). This grant includes [v1.0.0](https://github.com/PeptideTrade/peptide-molecular-weight-calculator/tree/v1.0.0), whose original archive predates the license file.
 
 You may use, modify and distribute the software commercially. Include the copyright and permission notices from [LICENSE](LICENSE) in all copies or substantial portions of the software. Academic citations and links to the project are welcome and optional.
 

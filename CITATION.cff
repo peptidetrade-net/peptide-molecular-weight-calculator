@@ -10,6 +10,6 @@ version: "1.0.0"
 date-released: 2026-12-02
 doi: "10.5281/zenodo.25647526"
 url: "https://peptidetrade.net/tools/peptide-molecular-weight-calculator"
-repository-code: "https://github.com/peptidetrade-net/peptide-molecular-weight-calculator"
-repository-artifact: "https://github.com/peptidetrade-net/peptide-molecular-weight-calculator/releases/tag/v1.0.0"
+repository-code: "https://github.com/PeptideTrade/peptide-molecular-weight-calculator"
+repository-artifact: "https://github.com/PeptideTrade/peptide-molecular-weight-calculator/releases/tag/v1.0.0"
 abstract: "A dependency-free JavaScript calculator for the neutral molecular formula, average molar mass and monoisotopic mass of linear peptides made from standard amino acids, with optional N-terminal acetylation and C-terminal amidation."
